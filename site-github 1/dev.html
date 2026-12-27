@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Central do desenvolvedor</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body data-p="dev.html">
+<div class="layout"><aside><span class="logo"></span><nav><a href="index.html">⌂ Início</a><a href="colecao.html">▦ Coleção</a><a href="dev.html">⚙ Desenvolvedor</a></nav></aside><div class="app"><header><span id="data"></span><span id="hora"></span></header>
+<main><h2>Central do desenvolvedor</h2><p>Edite, confira nas outras páginas e depois baixe o dados.js para enviar ao GitHub.</p><p id="msg" role="status"></p>
+<div class="box form"><h2>Textos e cor</h2><label>Nome do site<input data-k="logo"></label><label>Título<input data-k="titulo"></label><label>Descrição<textarea data-k="sub"></textarea></label><label>Cor principal<input type="color" data-k="cor"></label></div>
+<div class="box form"><h2>Novo photocard</h2><label>Nome<input id="nm"></label><label>Grupo<input id="ng"></label><label>Álbum<input id="na"></label><label>Foto<input id="nf" type="file" accept="image/*"></label><button id="addc">Adicionar card</button><div id="lc"></div></div>
+<div class="box form"><h2>Nova seção na página inicial</h2><label>Título<input id="st"></label><label>Texto<textarea id="sx"></textarea></label><button id="adds">Adicionar seção</button><div id="ls"></div></div>
+<div class="box"><button class="main" id="baixar">Baixar dados.js</button> <button id="reset">Descartar rascunho</button></div></main>
+</div></div>
+<script src="dados.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
